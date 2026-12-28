@@ -1,0 +1,68 @@
+[
+  {
+    "id": "prod-wheat",
+    "name": "Wheat Seeds",
+    "category": "Seeds",
+    "seller": "Seller A",
+    "sellerLocation": "Indore, MP",
+    "price": 500,
+    "stock": 10,
+    "unit": "5 kg bag",
+    "description": "High-germination Sharbati wheat seeds suited for Rabi sowing across central India."
+  },
+  {
+    "id": "prod-urea",
+    "name": "Urea Fertilizer",
+    "category": "Fertilizers",
+    "seller": "Seller B",
+    "sellerLocation": "Bhopal, MP",
+    "price": 300,
+    "stock": 5,
+    "unit": "10 kg sack",
+    "description": "Granular nitrogen-rich urea to support leafy growth and stronger crop stems."
+  },
+  {
+    "id": "prod-mustard",
+    "name": "Mustard Seeds",
+    "category": "Seeds",
+    "seller": "Seller A",
+    "sellerLocation": "Indore, MP",
+    "price": 700,
+    "stock": 0,
+    "unit": "2 kg pack",
+    "description": "Bold brown mustard seeds with high oil content. Currently waiting on the next farm batch."
+  },
+  {
+    "id": "prod-vermi",
+    "name": "Organic Vermicompost",
+    "category": "Fertilizers",
+    "seller": "Seller B",
+    "sellerLocation": "Bhopal, MP",
+    "price": 420,
+    "stock": 15,
+    "unit": "15 kg bag",
+    "description": "Nutrient-dense dark compost that gently improves soil texture and water retention."
+  },
+  {
+    "id": "prod-neem",
+    "name": "Neem Oil Bio-Spray",
+    "category": "Crop Care",
+    "seller": "Seller C",
+    "sellerLocation": "Nashik, MH",
+    "price": 360,
+    "stock": 8,
+    "unit": "500 ml bottle",
+    "description": "Cold-pressed natural neem oil spray for everyday protection against common leaf pests."
+  },
+  {
+    "id": "prod-soybean",
+    "name": "Soybean Seeds",
+    "category": "Seeds",
+    "seller": "Seller C",
+    "sellerLocation": "Nashik, MH",
+    "price": 650,
+    "stock": 12,
+    "unit": "5 kg bag",
+    "description": "Cleaned, graded soybean seeds ready for timely sowing with steady field emergence."
+  }
+]
